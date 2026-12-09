@@ -1,0 +1,9 @@
+transaction_id,date,category,product_name,quantity,unit_price,channel
+TXN-001,2026-11-01,Electronics,Wireless Mouse,2,2500,Online
+TXN-002,2026-11-02,Office Supplies,Notebook A4,5,600,In-Store
+TXN-003,2026-11-03,Electronics,USB-C Hub,1,4800,Online
+TXN-002,2026-11-02,Office Supplies,Notebook A4,5,600,In-Store
+TXN-004,2026-13-01,Furniture,Desk Lamp,1,3200,In-Store
+TXN-005,2026-11-05,Electronics,Mechanical Keyboard,-1,12000,Online
+TXN-006,2026-11-06,Stationery,Ballpoint Pen,10,abc,Online
+TXN-007,2026-11-07,Furniture,Office Chair,1,28500,In-Store
